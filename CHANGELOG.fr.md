@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=108737c8e410b6619affa5ed4dd015fd82cdf2552fa3487c3675fe54c33c598f -->
+<!-- phil-dev source-sha256=080ec3aa226030eeab4fdc7a291a764f7a8c9ef1338991844cf921c59ab5bd36 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `tilttek/score-sheets` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- `SheetDefinition::fromArray()` et `fromJson()` lisaient chaque catégorie, départage, opérande et place d'une
+  déclaration avant de les compter. Ils sont comptés d'abord, avec les mêmes refus.
 
 ## 0.1.1-alpha - 2026-12-15
 
